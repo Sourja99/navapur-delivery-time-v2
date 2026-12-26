@@ -1,7 +1,5 @@
 # Navapur Food Delivery Time
 
-AI Confluence 2026 Hackathon, IIT Guwahati. The task is to predict how many minutes each food order took to arrive. The score is RMSE in minutes, and lower is better.
-
 | Model | 20% hidden training orders | Out-of-fold, all training orders |
 |---|---|---|
 | Always guess the average | 18.43 | – |
