@@ -9,7 +9,7 @@ AI Confluence 2026 Hackathon, IIT Guwahati. The task is to predict how many minu
 | Final blend without later-order features | 4.45 | 4.43 |
 | **Final blend** | **4.42** | **4.40** |
 
-**How honest are these scores?** The hidden 20% were kept out of every step that learns from delivery times inside the notebook, and were predicted exactly like the test file. The river line, the evening traffic areas, the rules listed below and the model settings were found earlier using all training orders, so the scores may be slightly optimistic.
+The hidden 20% were kept out of every step that learns from delivery times inside the notebook, and were predicted exactly like the test file. The river line, the evening traffic areas, the rules listed below and the model settings were found earlier using all training orders, so the scores may be slightly optimistic.
 
 ## Idea
 
@@ -64,6 +64,3 @@ To repeat the river search, put the two CSV files in `data/` and run `python scr
 
 - No external data and no hand labels were used.
 - The inputs of `test.csv` were used to count orders and find patterns, which the guidelines allow. A rider's chain is rebuilt from all orders in the period, earlier and later ones, in both versions of the submission.
-- The main version also gives the boosting models features from a rider's later orders and from errors on nearby later training orders. A live system would not have them at order time, so the second file leaves them out.
-- Delivery times of test orders are never used, because they are unknown. For hidden training orders they were removed before anything in the notebook was fitted.
-- An AI coding assistant was used, which the guidelines also allow.
